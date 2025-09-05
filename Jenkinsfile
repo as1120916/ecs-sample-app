@@ -3,7 +3,7 @@ pipeline {
 
     environment {
         AWS_DEFAULT_REGION = "ap-south-1"
-        ECR_REPO = "123456789012.dkr.ecr.ap-south-1.amazonaws.com/newecr1"
+        ECR_REPO = "418272786402.dkr.ecr.ap-south-1.amazonaws.com/newecr1"
         IMAGE_TAG = "v${env.BUILD_NUMBER}"
     }
 
@@ -11,7 +11,7 @@ pipeline {
         stage('Checkout') {
             steps {
                 git branch: 'main',
-                    url: 'https://github.com/YOUR_GITHUB_USERNAME/ecs-sample-app.git'
+                    url: 'https://github.com/as1120916/ecs-sample-app.git'
             }
         }
 
@@ -46,3 +46,4 @@ pipeline {
         }
     }
 }
+
